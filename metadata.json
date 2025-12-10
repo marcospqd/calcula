@@ -1,0 +1,5 @@
+{
+  "name": "Lumina Calc",
+  "description": "A sleek, minimalist calculator that combines fast local arithmetic with powerful Gemini AI for natural language math problems.",
+  "requestFramePermissions": []
+}
